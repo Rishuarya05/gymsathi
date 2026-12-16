@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GymSathi new look</title>
+<meta name="claude:search" content="Clickable design sample of gym management software with three screens: a home page, the owner's Today screen and a member page. Try taking a payment, accepting a join request, moving a due date, applying an offer and switching between white and dark. Bright white, black, real gym photos and flat lime, with motion.">
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('gs-theme');if(t)document.documentElement.dataset.theme=t}catch{}if(!document.documentElement.dataset.theme)document.documentElement.dataset.theme='light'</script>
+</head>
+<body>
+<div class="strip"><div class="wrap">
+  <p>Design sample with made-up data. Some features shown are not built yet.</p>
+  <nav aria-label="Sample screens"><button type="button" data-go="home">Home page</button><button type="button" data-go="today">Dashboard</button><button type="button" data-go="member">Member page</button></nav>
+</div></div>
+
+<!-- ============ HOME ============ -->
+<div class="view on" id="v-home">
+  <div class="hero">
+    <div class="ph"><img class="l" src="img/gym-light.jpg" alt="Bright gym floor with bikes, benches and dumbbells"><img class="d" src="img/gym-dark.jpg" alt="Rows of dumbbells in a gym"></div>
+    <header class="top"><div class="wrap">
+      <span class="logo"><svg data-logo></svg>GymSathi</span>
+      <button type="button" class="round" data-theme-btn aria-label="Switch between white and dark"></button>
+      <button type="button" class="btn s" data-go="today">See it working</button>
+    </div></header>
+    <div class="wrap g">
+      <div>
+        <h1>Your gym's front desk, on&nbsp;autopilot</h1>
+        <p class="lead">Members join, pay and get reminded without you chasing anyone. Every rupee shows up on your phone.</p>
+        <div class="cta"><button type="button" class="btn" data-go="today">Open the live sample <svg class="i" data-i="arrow-right"></svg></button><button type="button" class="btn soft" data-hear><svg class="i" data-i="volume"></svg> Hear a payment</button></div>
+        <p class="fine b">₹499 a month. First 14 days free, no card.</p>
+      </div>
+      <div class="stage">
+        <div class="phone"><div class="in">
+          <div class="scr"><div class="hd"><b>IP</b>Iron Paradise Fitness</div><p class="bub me">JOIN</p><p class="bub">Welcome! Fill this short form to join. <u>Open the form</u></p><p class="bub me">Done. Sent my photo too.</p><p class="bub">Thank you, Rahul. The gym will confirm in a moment.</p></div>
+          <div class="scr"><div class="hd"><b>IP</b>Iron Paradise Fitness</div><p style="margin-top:22px;color:#585b5f">Rahul, your plan</p><p class="big">₹2,100</p><p>Quarterly, till 12 March</p><p style="color:#585b5f">Pays straight to the gym. No extra charge.</p><span class="pay">Pay with any UPI app</span></div>
+          <div class="scr lock"><p class="big">6:05</p><p>Monday, 14 December</p><div class="note"><svg class="i" data-i="wifi"></svg><span><b>Connected to gym Wi-Fi</b><br>Good morning, Rahul. Day 1.</span></div></div>
+          <div class="scr lock"><p class="big">10:00</p><p>Tuesday, 9 March</p><div class="note"><svg class="i" data-i="bell-ring"></svg><span><b>Your plan ends in 3 days</b><br>Renew in one tap. Quarterly, ₹2,100.</span></div></div>
+        </div></div>
+        <div class="own"><p class="who">On your phone</p><div class="row"><span class="av">RK</span><div><p class="b">Rahul Kumar wants to join</p><p class="sm mut">Quarterly, ₹2,100</p></div></div><span class="ok"><svg class="i" data-i="check"></svg> Accept</span></div>
+        <div class="own"><p class="who">Your phone says it aloud</p><p class="b big2">"Rahul se ₹2,100 mile"</p><div class="row slipline"><span class="sm mut">Receipt 124<br>made by itself</span><span class="stamp paid">PAID</span></div></div>
+        <div class="own"><p class="who">On your phone</p><div class="row"><span class="av tick"><svg class="i" data-i="check"></svg></span><div><p class="b">Rahul is in the gym</p><p class="sm mut">Marked present. Nothing to scan.</p></div></div></div>
+        <div class="own"><p class="who">On your phone</p><p class="b big2">14 reminders went out today</p><p class="sm mut">You didn't have to send one.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="steps"><div class="wrap"><ol id="steps">
+    <li><button type="button"><i></i><b>They join</b><span>They message JOIN on WhatsApp and fill one form. You tap Accept.</span></button></li>
+    <li><button type="button"><i></i><b>They pay</b><span>By UPI, straight to you. The receipt makes itself.</span></button></li>
+    <li><button type="button"><i></i><b>They walk in</b><span>Their phone meets your Wi-Fi, so they're marked present.</span></button></li>
+    <li><button type="button"><i></i><b>They renew</b><span>The reminder goes out before the plan ends.</span></button></li>
+  </ol><p class="cap" id="cap"></p></div></div>
+
+  <section class="sec tight">
+    <div class="wrap shead"><div><h2>Work it does by itself</h2><p class="intro">Each one has a simple on and off switch.</p></div><div class="arrows"><button type="button" class="round" data-slide="-1" aria-label="Previous"><svg class="i" data-i="arrow-left"></svg></button><button type="button" class="round" data-slide="1" aria-label="Next"><svg class="i" data-i="arrow-right"></svg></button></div></div>
+    <div class="track" id="track" tabindex="0" aria-label="Automatic features">
+      <article class="card"><div class="vis"><div class="bars" id="bars"><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s><s></s></div></div><div class="txt"><h3>Says every payment aloud</h3><p>The desk phone speaks in Hindi the moment money arrives.</p><button type="button" class="btn s" data-hear><svg class="i" data-i="volume"></svg> Hear it</button></div></article>
+      <article class="card"><div class="vis"><div class="wave"><s></s><s></s><s></s><span><svg class="i" data-i="wifi"></svg></span><img src="img/ankita-s.jpg" alt="" style="left:15%;top:20%"><img src="img/rohit-s.jpg" alt="" style="right:16%;top:28%;animation-delay:1.3s"><img src="img/shruti-s.jpg" alt="" style="left:24%;bottom:12%;animation-delay:2.4s"></div></div><div class="txt"><h3>Knows who came today</h3><p>When a member's phone joins your gym Wi-Fi, they're marked present. No scanning and no check-out.</p></div></article>
+      <article class="card"><div class="vis"><div class="till"><div><span>Should be in the drawer</span><b>₹3,700</b></div><div><span>Staff counted</span><b>₹3,500</b></div><div><span>Short</span><span>₹200</span></div></div></div><div class="txt"><h3>Checks the cash drawer</h3><p>Staff type what they counted. If it doesn't match, you know the same minute.</p></div></article>
+      <article class="card"><div class="vis"><div class="poster"><img src="img/barbell.jpg" alt=""><b>Happy New Year 2027</b><span>Iron Paradise Fitness</span></div></div><div class="txt"><h3>Makes your festival posters</h3><p>Ready every festival morning with your gym's name and logo. You just share it.</p></div></article>
+      <article class="card"><div class="vis"><div class="weeks" role="img" aria-label="Visits each week: 5, 5, 4, 2, 0"><s style="height:112px"></s><s style="height:112px"></s><s style="height:90px"></s><s style="height:46px"></s><s></s></div></div><div class="txt"><h3>Spots who is about to leave</h3><p>Priya came 5 times a week. This week, zero. You see her name before she quits.</p></div></article>
+      <article class="card"><div class="vis"><div class="flip"><span>12</span><svg class="i" data-i="arrow-right"></svg><span>13</span></div></div><div class="txt"><h3>Gym closed? Plans move too</h3><p>Mark a holiday once. Every member gets that day back, and gets told.</p></div></article>
+    </div>
+  </section>
+
+  <section class="day sec" id="day"><div class="wrap"><h2>One day at your gym</h2><ol>
+    <li><time>6:05 am</time><p>The first member walks in and is marked present.</p><small>By itself</small></li>
+    <li><time>10:00 am</time><p>Members whose plan ends this week get a reminder.</p><small>By itself</small></li>
+    <li><time>1:20 pm</time><p>₹2,100 arrives by UPI. The receipt is made and sent.</p><small>By itself</small></li>
+    <li><time>9:00 pm</time><p>Staff count the cash and type one number.</p><small>Staff, 10 seconds</small></li>
+    <li><time>9:05 pm</time><p>The day's total reaches your phone at home.</p><small>By itself</small></li>
+  </ol></div></section>
+
+  <section class="sec"><div class="wrap"><h2>You stay in charge</h2><p class="intro">It does the repeat work. Anything about money or people waits for you.</p>
+    <div class="two"><div><h3>It does these</h3><ul>
+      <li><svg class="i" data-i="wifi"></svg>Marks attendance</li><li><svg class="i" data-i="receipt-text"></svg>Makes receipts for UPI payments</li><li><svg class="i" data-i="bell-ring"></svg>Sends reminders by phone notification and email</li><li><svg class="i" data-i="database-backup"></svg>Saves a small backup every night</li><li><svg class="i" data-i="clock"></svg>Sends you the day's total</li></ul></div>
+    <div><h3>You decide these</h3><ul>
+      <li><svg class="i" data-i="user-plus"></svg>Who joins</li><li><svg class="i" data-i="tag"></svg>Offers: % off, ₹ off or free days</li><li><svg class="i" data-i="calendar-plus"></svg>More time to pay dues</li><li><svg class="i" data-i="x"></svg>Cancelling a receipt</li><li><svg class="i" data-i="percent"></svg>Any big discount your staff gives</li></ul></div></div>
+  </div></section>
+
+  <section class="sec last"><div class="wrap price">
+    <div><h2>Two plans. Same features.</h2><p class="intro">Pick by the size of your gym. Pay monthly by cash or UPI.</p></div>
+    <div><h3>Starter</h3><p class="num">₹499</p><p class="mut">a month</p><ul><li><svg class="i" data-i="check"></svg>Up to 300 members</li><li><svg class="i" data-i="check"></svg>3 staff logins</li></ul><button type="button" class="btn" data-go="today">Try the sample</button></div>
+    <div><h3>Pro</h3><p class="num">₹999</p><p class="mut">a month</p><ul><li><svg class="i" data-i="check"></svg>Unlimited members</li><li><svg class="i" data-i="check"></svg>15 staff logins</li></ul><button type="button" class="btn" data-go="today">Try the sample</button></div>
+  </div></section>
+
+  <footer><div class="wrap"><h2>See your own gym's name on it</h2><button type="button" class="btn lime" data-go="today">Open the live sample <svg class="i" data-i="arrow-right"></svg></button>
+    <div class="end"><span>GymSathi, made in Bhagalpur, Bihar</span><span>Photos: Unsplash</span></div></div></footer>
+</div>
+
+<!-- ============ APP ============ -->
+<div class="view" id="v-app"><div class="app">
+  <nav class="rail" aria-label="Main menu">
+    <span class="logo"><svg data-logo></svg>GymSathi</span>
+    <button type="button" data-tab="today"><svg class="i" data-i="house"></svg>Today</button>
+    <button type="button" data-tab="member"><svg class="i" data-i="users"></svg>Members</button>
+    <button type="button" data-tab="Money"><svg class="i" data-i="wallet"></svg>Money</button>
+    <button type="button" data-tab="Messages"><svg class="i" data-i="message-circle"></svg>Messages</button>
+    <button type="button" data-tab="More"><svg class="i" data-i="menu"></svg>More</button>
+    <p class="gym"><b>Iron Paradise Fitness</b><br><span class="mut">Bhagalpur</span></p>
+  </nav>
+  <main>
+    <div id="p-today">
+      <div class="bar"><h1>Sunday, 13 December</h1>
+        <label class="find"><svg class="i" data-i="search"></svg><span class="vh">Find a member</span><input id="find" type="search" placeholder="Find a member" list="names" autocomplete="off"></label><datalist id="names"></datalist>
+        <button type="button" class="round" data-theme-btn aria-label="Switch between white and dark"></button></div>
+      <div class="grid">
+        <section class="slab"><h2>Money received today</h2><p class="num" id="total"></p>
+          <div class="foot"><span><b>Cash</b> <span id="cash">₹3,700</span></span><span><b>UPI</b> <span id="upi">₹4,200</span></span><span><span id="cnt">6</span> payments</span>
+            <span class="acts"><button type="button" class="round" id="mute" aria-label="Voice" aria-pressed="true"></button><button type="button" class="btn" id="take"><svg class="i" data-i="plus"></svg> Try a payment</button></span></div></section>
+        <section class="owe"><h2>Still to collect</h2><p class="num">₹8,070</p><p>from 9 members</p><ul><li><span>Vikash Yadav</span><b>₹1,300</b></li><li><span>Karan Malhotra</span><b>₹780</b></li><li><span>Rohit Raj</span><b>₹400</b></li></ul><button type="button" class="btn s" data-tip="The full list of 9 opens here in the real app">See all 9</button></section>
+
+        <section class="box"><h2>Waiting for your yes</h2><ul class="list" id="yes"></ul><p class="hint sm mut">Accept, and they get a welcome message with their membership card.</p></section>
+        <section class="box"><h2>In the gym right now</h2><p class="sm mut">Known from phones on your gym Wi-Fi</p><div class="now"><span class="num" id="now"></span><span class="mut">members.<br>Busiest at 7 pm.</span></div><div class="faces" id="faces"></div><div class="hours" id="hours"></div><div class="ax"><span>6 am</span><span>2 pm</span><span>10 pm</span></div></section>
+
+        <section class="box"><h2>Plans ending this week</h2><ul class="list" id="ending"></ul></section>
+        <section class="box"><h2>Done for you today</h2><ul class="did">
+          <li><svg class="i" data-i="wifi"></svg>31 members marked present<time>all day</time></li>
+          <li><svg class="i" data-i="bell-ring"></svg>14 reminders sent<time>10:00 am</time></li>
+          <li><svg class="i" data-i="receipt-text"></svg>3 UPI payments matched<time>last 6:42 pm</time></li>
+          <li><svg class="i" data-i="database-backup"></svg>Backup saved, 0.6 MB<time>2:00 am</time></li>
+          <li><svg class="i" data-i="sparkles"></svg>Christmas poster is ready<time>to share</time></li></ul></section>
+
+        <section class="box wide"><h2>Last 6 months</h2><p class="sm mut">December is only till today</p><div class="months" id="months"></div></section>
+      </div>
+    </div>
+    <div id="p-member" hidden>
+      <div class="bar"><button type="button" class="round" data-go="today" aria-label="Back to Today"><svg class="i" data-i="arrow-left"></svg></button><span class="b grow">Member</span><button type="button" class="round" data-theme-btn aria-label="Switch between white and dark"></button></div>
+      <div id="mbody"></div>
+    </div>
+  </main>
+</div></div>
+
+<dialog id="renew" aria-labelledby="rt"></dialog>
+<div id="slips"></div><div class="tip" id="tip" role="status"></div>
+<script src="icons.js"></script><script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+<header class="pub-top"><div class="pub-wrap row-between"><?php $class = ''; require APP_PATH . '/Views/partials/brand.php'; ?><button class="btn btn-ghost btn-icon" type="button" data-theme-toggle aria-label="Light or dark"><span class="t-sun"><?= icon('sun') ?></span><span class="t-moon"><?= icon('moon') ?></span></button></div></header>

@@ -1,0 +1,29 @@
+Options -Indexes
+RewriteEngine On
+
+# Real files (css, js, images) are served directly; everything else goes to index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [QSA,L]
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header unset X-Powered-By
+    <Files "speculation.json">
+        Header set Content-Type "application/speculationrules+json"
+    </Files>
+    # css, js, fonts and icons carry ?v=<file time> in their address, so browsers may keep them for a year
+    <FilesMatch "\.(css|js|woff2|png|webp|svg|ico)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+</IfModule>
+
+<IfModule mod_mime.c>
+    AddType image/webp .webp
+</IfModule>
+
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>

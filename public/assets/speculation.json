@@ -1,0 +1,15 @@
+{
+  "prefetch": [{
+    "source": "document",
+    "where": { "and": [
+      { "href_matches": "/*" },
+      { "not": { "href_matches": "/*download*" } },
+      { "not": { "href_matches": "/*excel*" } },
+      { "not": { "href_matches": "/*backup/*" } },
+      { "not": { "href_matches": "/*poster*" } },
+      { "not": { "href_matches": "/*stickers*" } },
+      { "not": { "href_matches": "/*manifest*" } }
+    ] },
+    "eagerness": "moderate"
+  }]
+}
